@@ -1,0 +1,10 @@
+{
+  "title": "TCGA Lung LUAD LUSC Control Package",
+  "id": "dinhtri950/tcga-lung-luad-lusc-control",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "description": "Private manifests, audits, resumable batch build and upload scripts for the 236-slide TCGA LUAD/LUSC WSI cohort. No SVS images are included."
+}
