@@ -1,0 +1,8 @@
+# Keep large source images and download scratch on the data drive, not in Git.
+/train/*/*.svs
+/validation/*/*.svs
+/test/*/*.svs
+/.gdc_download/
+/DOWNLOAD_STATUS.csv
+*.zip
+*.zip.partial

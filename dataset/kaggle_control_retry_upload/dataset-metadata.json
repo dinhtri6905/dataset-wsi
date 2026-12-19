@@ -6,5 +6,5 @@
       "name": "other"
     }
   ],
-  "description": "Private manifests, audits, resumable batch build and upload scripts for the 236-slide TCGA LUAD/LUSC WSI cohort. No SVS images are included."
+  "description": "Private manifests, audits, one-Dataset resumable upload runner, and legacy batch scripts for the 236-slide TCGA LUAD/LUSC WSI cohort. No SVS images are included."
 }

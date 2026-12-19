@@ -158,7 +158,7 @@ def main():
                         help="Folder containing the manifest and audit CSV files.")
     parser.add_argument("--output-root", type=Path, default=Path("/tmp/tcga_lung_luad_lusc_wsi"))
     parser.add_argument("--dtt-root", type=Path, default=Path("/tmp/tcga_lung_luad_lusc_gdc_dtt"))
-    parser.add_argument("--dataset-id", default="dinhtri950/tcga-lung-luad-lusc-wsi")
+    parser.add_argument("--dataset-id", default="dinhtri950/dataset-wsi-luad-lusc")
     parser.add_argument("--preflight-only", action="store_true")
     parser.add_argument("--margin-gb", type=float, default=2.0)
     args = parser.parse_args()

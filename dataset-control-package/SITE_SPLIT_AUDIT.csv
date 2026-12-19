@@ -1,0 +1,33 @@
+﻿split,source_site,LUAD_patients,LUSC_patients,total_patients
+train,ABS - IUPUI,0,2,2
+train,ABS - Lahey Clinic,2,0,2
+train,Albert Einstein Medical Center,1,0,1
+train,Candler,2,0,2
+train,Christiana Healthcare,14,3,17
+train,Cureline,1,2,3
+train,Fox Chase Cancer Center,3,1,4
+train,Gundersen Lutheran Health System,1,0,1
+train,ILSBio,1,0,1
+train,Indivumed,9,9,18
+train,MSKCC,0,6,6
+train,Mayo Clinic - Rochester,0,8,8
+train,Ontario Institute for Cancer Research,2,5,7
+train,Princess Margaret Hospital (Canada),0,1,1
+train,Roswell Park,1,5,6
+train,St. Joseph's Medical Center (MD),2,2,4
+train,Thoraxklinik at University Hospital Heidelberg,1,0,1
+train,UNC,2,1,3
+train,University of Miami,2,0,2
+train,University of Pittsburgh,2,2,4
+train,Washington University - Alabama,0,2,2
+train,Washington University - CHUV,0,6,6
+train,Washington University - Cleveland Clinic,3,0,3
+train,Washington University - Emory,3,3,6
+train,Washington University - Mayo Clinic,5,0,5
+train,Washington University - NYU,4,3,7
+train,Washington University - Rush University,2,1,3
+train,Washington University - St. Louis,0,1,1
+validation,International Genomics Consortium,8,8,16
+validation,Prince Charles Hospital,7,7,14
+test,Asterand,28,28,56
+test,Johns Hopkins,12,12,24

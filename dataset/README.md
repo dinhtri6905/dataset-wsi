@@ -1,5 +1,10 @@
 # TCGA-Lung dataset package
 
+The intended final Kaggle Dataset is `dinhtri950/dataset-wsi-luad-lusc`. See
+[`UPLOAD_PLAN.md`](UPLOAD_PLAN.md) for the single-Dataset workflow and
+[`KAGGLE_IMPORT_GUIDE.md`](KAGGLE_IMPORT_GUIDE.md) for Kaggle instructions. The
+13-Dataset batch uploader is a legacy workflow.
+
 ## Dataset contents
 
 | Split | LUAD | LUSC | Total |
@@ -37,7 +42,8 @@ The source-site mapping is based on the [GDC TCGA Tissue Source Site code table]
 - `KAGGLE_ARCHIVE_CONTENTS.csv` and `KAGGLE_FILE_URLS.csv`: mapping from archives to the 236 individual WSI records and direct GDC URLs.
 - `KAGGLE_REMOTE_SMOKE_URL.txt` and `KAGGLE_REMOTE_SMOKE_FILES.csv`: two-file small import to validate GDC archive handling in Kaggle first.
 - `KAGGLE_IMPORT_GUIDE.md`: Kaggle import steps and verification instructions.
-- `build_kaggle_wsi_dataset.py`: uses the resumable GDC Data Transfer Tool in a Kaggle Notebook, verifies MD5/size, and stages the full six-folder Dataset under `/tmp` for Kaggle CLI upload.
+- `run_kaggle_wsi_single_dataset.py`: downloads one WSI at a time, verifies size/MD5, checkpoints Kaggle upload tokens and publishes one final Dataset version after all manifest files are ready.
+- `build_kaggle_wsi_dataset.py`: shared GDC Data Transfer Tool and checksum helpers. Its old one-shot full-cohort staging entry point is disabled.
 - `verify_kaggle_wsi.py`: checks file count, class/split counts, file sizes, and optionally MD5 checksums after import.
 - `build_kaggle_index.py`: resolves each manifest row to a Kaggle-mounted image path and writes a small index.
 - `make_kaggle_split_tree.py`: alternative extractor for an already-imported archive Dataset; checks free space before extraction.
@@ -46,4 +52,4 @@ The source-site mapping is based on the [GDC TCGA Tissue Source Site code table]
 
 This folder currently contains manifests and metadata; it does **not** contain the `.svs` image files. The `image_qc_status` field is `NOT_DOWNLOADED`. The Kaggle smoke archive was confirmed to contain two `.svs` files; the final 236-image Dataset has not yet been built or uploaded. The direct Kaggle Notebook builder verifies size and MD5 during extraction.
 
-GDC file sizes total 189.67 GB across the selected 236 WSI: train 107.67 GB, validation 20.90 GB and test 61.10 GB. See `KAGGLE_IMPORT_GUIDE.md` for the direct build-and-upload workflow and Kaggle private storage requirement.
+GDC file sizes total 189.67 GB across the selected 236 WSI: train 107.67 GB, validation 20.90 GB and test 61.10 GB. `/tmp` is temporary; the current workflow keeps only one slide there at a time and stores progress metadata in Kaggle. Staged upload-token retention still needs a pilot on the Kaggle account.

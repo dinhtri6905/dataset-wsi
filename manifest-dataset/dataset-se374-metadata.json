@@ -1,0 +1,10 @@
+{
+  "title": "dataset-se374",
+  "id": "dinhtri950/dataset-se374",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "description": "240 open-access TCGA diagnostic SVS whole-slide images for LUAD/LUSC; patient- and TCGA tissue-source-site-disjoint train, validation, and test splits. Includes DATASET_MANIFEST.csv and split audit files. Source: NCI Genomic Data Commons (GDC). Do not attempt to re-identify participants."
+}
